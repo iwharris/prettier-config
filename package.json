@@ -9,7 +9,7 @@
     "index.d.ts"
   ],
   "scripts": {
-    "build": "tsc --target es5 --lib es2015 --declaration index.ts",
+    "build": "tsc --target es2022 --lib es2022 --module commonjs --types node --declaration index.ts",
     "prepublishOnly": "npm run build",
     "test": "exit 0"
   },
